@@ -13,7 +13,7 @@
               "cards": [
                 {
                   "type": "markdown",
-                  "content": "{% if is_state('switch.heater_kitchen_l1','off')  and\nis_state('switch.heater_kitchen_l2','off') and\nis_state('switch.heater_livingroom_l1','off')  and\nis_state('switch.heater_livingroom_l2','off') and\nis_state('switch.heater_saloon_l1','off')  and\nis_state('switch.heater_saloon_l2','off') and\nis_state('switch.heater_sdb_h_l1','off')  and\nis_state('switch.heater_sdb_h_l2','off') and\nis_state('switch.heater_yoann_l1','off')  and\nis_state('switch.heater_yoann_l2','off') and\nis_state('switch.heater_amandine_l1','off')  and\nis_state('switch.heater_amandine_l2','off') and\nis_state('switch.heater_office_l1','off')  and\nis_state('switch.heater_office_l2','off') %}\n\n## Chauffage Mode :<font color=#94ff66 > CONFORT </font>\n\n{% elif is_state('switch.heater_kitchen_l1','on')  and\nis_state('switch.heater_kitchen_l2','on') and\nis_state('switch.heater_livingroom_l1','on')  and\nis_state('switch.heater_livingroom_l2','on') and\nis_state('switch.heater_saloon_l1','on')  and\nis_state('switch.heater_saloon_l2','on') and\nis_state('switch.heater_sdb_h_l1','on')  and\nis_state('switch.heater_sdb_h_l2','on') and\nis_state('switch.heater_yoann_l1','on')  and\nis_state('switch.heater_yoann_l2','on') and\nis_state('switch.heater_amandine_l1','on')  and\nis_state('switch.heater_amandine_l2','on') and\nis_state('switch.heater_office_l1','on')  and\nis_state('switch.heater_office_l2','on')  %}\n\n## Chauffage Mode :<font color=orange > ECO </font>\n\n{% elif is_state('switch.heater_kitchen_l1','off')  and\nis_state('switch.heater_kitchen_l2','on') and\nis_state('switch.heater_livingroom_l1','off')  and\nis_state('switch.heater_livingroom_l2','on') and\nis_state('switch.heater_saloon_l1','off')  and\nis_state('switch.heater_saloon_l2','on') and\nis_state('switch.heater_sdb_h_l1','off')  and\nis_state('switch.heater_sdb_h_l2','on') and\nis_state('switch.heater_yoann_l1','off')  and\nis_state('switch.heater_yoann_l2','on') and\nis_state('switch.heater_amandine_l1','off')  and\nis_state('switch.heater_amandine_l2','on') and\nis_state('switch.heater_office_l1','off')  and\nis_state('switch.heater_office_l2','on')  %}\n\n## Chauffage Mode :<font color=cyan > HG </font>\n\n{% elif is_state('switch.heater_kitchen_l1','on')  and\nis_state('switch.heater_kitchen_l2','off') and\nis_state('switch.heater_livingroom_l1','on')  and\nis_state('switch.heater_livingroom_l2','off') and\nis_state('switch.heater_saloon_l1','on')  and\nis_state('switch.heater_saloon_l2','off') and\nis_state('switch.heater_sdb_h_l1','on')  and\nis_state('switch.heater_sdb_h_l2','off') and\nis_state('switch.heater_yoann_l1','on')  and\nis_state('switch.heater_yoann_l2','off') and\nis_state('switch.heater_amandine_l1','on')  and\nis_state('switch.heater_amandine_l2','off') and\nis_state('switch.heater_office_l1','on')  and\nis_state('switch.heater_office_l2','off')  %}\n\n## Chauffage Mode :<font color=red > OFF </font>\n\n{% else %}\n\n## Chauffage Mode :<font color=red > Unknow </font>\n\n{% endif %}"
+                  "content": "{% if is_state('switch.heater_kitchen_l1','off')  and\nis_state('switch.heater_kitchen_l2','off') and\nis_state('switch.heater_livingroom_l1','off')  and\nis_state('switch.heater_livingroom_l2','off') and\nis_state('switch.heater_saloon_l1','off')  and\nis_state('switch.heater_saloon_l2','off') and\nis_state('switch.heater_sdb_h_l1','off')  and\nis_state('switch.heater_sdb_h_l2','off') and\nis_state('switch.heater_yoann_l1','off')  and\nis_state('switch.heater_yoann_l2','off') and\nis_state('switch.heater_amandine_l1','off')  and\nis_state('switch.heater_amandine_l2','off') %}\n\n## Chauffage Mode :<font color=#94ff66 > CONFORT </font>\n\n{% elif is_state('switch.heater_kitchen_l1','on')  and\nis_state('switch.heater_kitchen_l2','on') and\nis_state('switch.heater_livingroom_l1','on')  and\nis_state('switch.heater_livingroom_l2','on') and\nis_state('switch.heater_saloon_l1','on')  and\nis_state('switch.heater_saloon_l2','on') and\nis_state('switch.heater_sdb_h_l1','on')  and\nis_state('switch.heater_sdb_h_l2','on') and\nis_state('switch.heater_yoann_l1','on')  and\nis_state('switch.heater_yoann_l2','on') and\nis_state('switch.heater_amandine_l1','on')  and\nis_state('switch.heater_amandine_l2','on') %}\n\n## Chauffage Mode :<font color=orange > ECO </font>\n\n{% elif is_state('switch.heater_kitchen_l1','off')  and\nis_state('switch.heater_kitchen_l2','on') and\nis_state('switch.heater_livingroom_l1','off')  and\nis_state('switch.heater_livingroom_l2','on') and\nis_state('switch.heater_saloon_l1','off')  and\nis_state('switch.heater_saloon_l2','on') and\nis_state('switch.heater_sdb_h_l1','off')  and\nis_state('switch.heater_sdb_h_l2','on') and\nis_state('switch.heater_yoann_l1','off')  and\nis_state('switch.heater_yoann_l2','on') and\nis_state('switch.heater_amandine_l1','off')  and\nis_state('switch.heater_amandine_l2','on') %}\n\n## Chauffage Mode :<font color=cyan > HG </font>\n\n{% elif is_state('switch.heater_kitchen_l1','on')  and\nis_state('switch.heater_kitchen_l2','off') and\nis_state('switch.heater_livingroom_l1','on')  and\nis_state('switch.heater_livingroom_l2','off') and\nis_state('switch.heater_saloon_l1','on')  and\nis_state('switch.heater_saloon_l2','off') and\nis_state('switch.heater_sdb_h_l1','on')  and\nis_state('switch.heater_sdb_h_l2','off') and\nis_state('switch.heater_yoann_l1','on')  and\nis_state('switch.heater_yoann_l2','off') and\nis_state('switch.heater_amandine_l1','on')  and\nis_state('switch.heater_amandine_l2','off') %}\n\n## Chauffage Mode :<font color=red > OFF </font>\n\n{% else %}\n\n## Chauffage Mode :<font color=red > Unknow </font>\n\n{% endif %}"
                 },
                 {
                   "type": "markdown",
@@ -258,7 +258,7 @@
               "cards": [
                 {
                   "type": "markdown",
-                  "content": "{% if is_state('switch.heater_kitchen_l1','off')  and\nis_state('switch.heater_kitchen_l2','off') and\nis_state('switch.heater_livingroom_l1','off')  and\nis_state('switch.heater_livingroom_l2','off') and\nis_state('switch.heater_saloon_l1','off')  and\nis_state('switch.heater_saloon_l2','off') and\nis_state('switch.heater_sdb_h_l1','off')  and\nis_state('switch.heater_sdb_h_l2','off') and\nis_state('switch.heater_yoann_l1','off')  and\nis_state('switch.heater_yoann_l2','off') and\nis_state('switch.heater_amandine_l1','off')  and\nis_state('switch.heater_amandine_l2','off') and\nis_state('switch.heater_office_l1','off')  and\nis_state('switch.heater_office_l2','off') %}\n\n## Mode :<font color=#94ff66 > CONFORT </font>\n\n{% elif is_state('switch.heater_kitchen_l1','on')  and\nis_state('switch.heater_kitchen_l2','on') and\nis_state('switch.heater_livingroom_l1','on')  and\nis_state('switch.heater_livingroom_l2','on') and\nis_state('switch.heater_saloon_l1','on')  and\nis_state('switch.heater_saloon_l2','on') and\nis_state('switch.heater_sdb_h_l1','on')  and\nis_state('switch.heater_sdb_h_l2','on') and\nis_state('switch.heater_yoann_l1','on')  and\nis_state('switch.heater_yoann_l2','on') and\nis_state('switch.heater_amandine_l1','on')  and\nis_state('switch.heater_amandine_l2','on') and\nis_state('switch.heater_office_l1','on')  and\nis_state('switch.heater_office_l2','on')  %}\n\n## Mode :<font color=orange > ECO </font>\n\n{% elif is_state('switch.heater_kitchen_l1','off')  and\nis_state('switch.heater_kitchen_l2','on') and\nis_state('switch.heater_livingroom_l1','off')  and\nis_state('switch.heater_livingroom_l2','on') and\nis_state('switch.heater_saloon_l1','off')  and\nis_state('switch.heater_saloon_l2','on') and\nis_state('switch.heater_sdb_h_l1','off')  and\nis_state('switch.heater_sdb_h_l2','on') and\nis_state('switch.heater_yoann_l1','off')  and\nis_state('switch.heater_yoann_l2','on') and\nis_state('switch.heater_amandine_l1','off')  and\nis_state('switch.heater_amandine_l2','on') and\nis_state('switch.heater_office_l1','off')  and\nis_state('switch.heater_office_l2','on')  %}\n\n## Mode :<font color=cyan > HG </font>\n\n{% elif is_state('switch.heater_kitchen_l1','on')  and\nis_state('switch.heater_kitchen_l2','off') and\nis_state('switch.heater_livingroom_l1','on')  and\nis_state('switch.heater_livingroom_l2','off') and\nis_state('switch.heater_saloon_l1','on')  and\nis_state('switch.heater_saloon_l2','off') and\nis_state('switch.heater_sdb_h_l1','on')  and\nis_state('switch.heater_sdb_h_l2','off') and\nis_state('switch.heater_yoann_l1','on')  and\nis_state('switch.heater_yoann_l2','off') and\nis_state('switch.heater_amandine_l1','on')  and\nis_state('switch.heater_amandine_l2','off') and\nis_state('switch.heater_office_l1','on')  and\nis_state('switch.heater_office_l2','off')  %}\n\n## Mode :<font color=red > OFF </font>\n\n{% else %}\n\n## Mode :<font color=red > Unknow </font>\n\n{% endif %}"
+                  "content": "{% if is_state('switch.heater_kitchen_l1','off')  and\nis_state('switch.heater_kitchen_l2','off') and\nis_state('switch.heater_livingroom_l1','off')  and\nis_state('switch.heater_livingroom_l2','off') and\nis_state('switch.heater_saloon_l1','off')  and\nis_state('switch.heater_saloon_l2','off') and\nis_state('switch.heater_sdb_h_l1','off')  and\nis_state('switch.heater_sdb_h_l2','off') and\nis_state('switch.heater_yoann_l1','off')  and\nis_state('switch.heater_yoann_l2','off') and\nis_state('switch.heater_amandine_l1','off')  and\nis_state('switch.heater_amandine_l2','off') %}\n\n## Mode :<font color=#94ff66 > CONFORT </font>\n\n{% elif is_state('switch.heater_kitchen_l1','on')  and\nis_state('switch.heater_kitchen_l2','on') and\nis_state('switch.heater_livingroom_l1','on')  and\nis_state('switch.heater_livingroom_l2','on') and\nis_state('switch.heater_saloon_l1','on')  and\nis_state('switch.heater_saloon_l2','on') and\nis_state('switch.heater_sdb_h_l1','on')  and\nis_state('switch.heater_sdb_h_l2','on') and\nis_state('switch.heater_yoann_l1','on')  and\nis_state('switch.heater_yoann_l2','on') and\nis_state('switch.heater_amandine_l1','on')  and\nis_state('switch.heater_amandine_l2','on') %}\n\n## Mode :<font color=orange > ECO </font>\n\n{% elif is_state('switch.heater_kitchen_l1','off')  and\nis_state('switch.heater_kitchen_l2','on') and\nis_state('switch.heater_livingroom_l1','off')  and\nis_state('switch.heater_livingroom_l2','on') and\nis_state('switch.heater_saloon_l1','off')  and\nis_state('switch.heater_saloon_l2','on') and\nis_state('switch.heater_sdb_h_l1','off')  and\nis_state('switch.heater_sdb_h_l2','on') and\nis_state('switch.heater_yoann_l1','off')  and\nis_state('switch.heater_yoann_l2','on') and\nis_state('switch.heater_amandine_l1','off')  and\nis_state('switch.heater_amandine_l2','on') %}\n\n## Mode :<font color=cyan > HG </font>\n\n{% elif is_state('switch.heater_kitchen_l1','on')  and\nis_state('switch.heater_kitchen_l2','off') and\nis_state('switch.heater_livingroom_l1','on')  and\nis_state('switch.heater_livingroom_l2','off') and\nis_state('switch.heater_saloon_l1','on')  and\nis_state('switch.heater_saloon_l2','off') and\nis_state('switch.heater_sdb_h_l1','on')  and\nis_state('switch.heater_sdb_h_l2','off') and\nis_state('switch.heater_yoann_l1','on')  and\nis_state('switch.heater_yoann_l2','off') and\nis_state('switch.heater_amandine_l1','on')  and\nis_state('switch.heater_amandine_l2','off') %}\n\n## Mode :<font color=red > OFF </font>\n\n{% else %}\n\n## Mode :<font color=red > Unknow </font>\n\n{% endif %}"
                 },
                 {
                   "type": "tile",
@@ -440,6 +440,14 @@
                   "entity": "switch.lampe_terrasse_l1",
                   "name": "Guirlande Terrasse",
                   "show_state": true
+                },
+                {
+                  "show_name": true,
+                  "show_icon": true,
+                  "type": "button",
+                  "entity": "switch.0x70b3d52b600fe6c0",
+                  "show_state": true,
+                  "name": "Salle à manger "
                 }
               ]
             }
@@ -679,6 +687,106 @@
               "content": "# Network Status"
             }
           }
+        },
+        {
+          "type": "sections",
+          "max_columns": 4,
+          "icon": "mdi:webcam",
+          "path": "",
+          "sections": [
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "markdown",
+                  "content": "## CHAMROUSSE"
+                },
+                {
+                  "type": "heading",
+                  "heading": "Recoin Metéo",
+                  "heading_style": "title"
+                },
+                {
+                  "show_state": false,
+                  "show_name": false,
+                  "camera_view": "auto",
+                  "fit_mode": "cover",
+                  "type": "picture-entity",
+                  "entity": "camera.webcam_chamrousse_vue_grenoble_vercors",
+                  "camera_image": "camera.webcam_chamrousse_vue_grenoble_vercors"
+                },
+                {
+                  "type": "heading",
+                  "heading": "Le Recoin",
+                  "heading_style": "title"
+                },
+                {
+                  "show_state": false,
+                  "show_name": false,
+                  "camera_view": "auto",
+                  "fit_mode": "cover",
+                  "type": "picture-entity",
+                  "entity": "camera.webcam_le_recoin_de_chamrousse",
+                  "camera_image": "camera.webcam_le_recoin_de_chamrousse"
+                },
+                {
+                  "type": "heading",
+                  "heading": "Les Crètes",
+                  "heading_style": "title"
+                },
+                {
+                  "show_state": false,
+                  "show_name": false,
+                  "camera_view": "auto",
+                  "fit_mode": "cover",
+                  "type": "picture-entity",
+                  "entity": "camera.webcam_chamrousse_les_cretes",
+                  "camera_image": "camera.webcam_chamrousse_les_cretes",
+                  "aspect_ratio": "2"
+                },
+                {
+                  "type": "heading",
+                  "heading": "La Croix",
+                  "heading_style": "title"
+                },
+                {
+                  "show_state": false,
+                  "show_name": false,
+                  "camera_view": "auto",
+                  "fit_mode": "cover",
+                  "type": "picture-entity",
+                  "entity": "camera.webcam_croix_de_chamrousse",
+                  "camera_image": "camera.webcam_croix_de_chamrousse",
+                  "aspect_ratio": "2"
+                },
+                {
+                  "type": "markdown",
+                  "content": "## CORENCON"
+                },
+                {
+                  "type": "heading",
+                  "heading_style": "title",
+                  "heading": "Alt 1737m"
+                },
+                {
+                  "type": "picture-entity",
+                  "entity": "camera.live_neos360_com",
+                  "camera_image": "camera.live_neos360_com"
+                },
+                {
+                  "type": "heading",
+                  "heading_style": "title",
+                  "heading": "Alt 1500m"
+                },
+                {
+                  "type": "picture-entity",
+                  "entity": "camera.live_neos360_com_2",
+                  "camera_image": "camera.live_neos360_com_2"
+                }
+              ]
+            }
+          ],
+          "header": {}
         }
       ]
     }

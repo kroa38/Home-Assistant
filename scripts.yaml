@@ -73,11 +73,14 @@ confort_chauffage_1er:
     device_id: 9680359b9acf1c802a10f1c6e7b147b6
     entity_id: 0929443bbd6b2cda72693eedbd337298
     domain: switch
+    enabled: false
   - delay: '{{ dl }}'
+    enabled: false
   - type: turn_off
     device_id: 9680359b9acf1c802a10f1c6e7b147b6
     entity_id: 44f963b96b34d6cd550695ce6f74a9e8
     domain: switch
+    enabled: false
   alias: confort_chauffage_1er
   description: onfort_chauffage_1er (l1 = off, l2  = off)
 eco_chauffage_rdc:
@@ -155,11 +158,14 @@ eco_chauffage_1er:
     device_id: 9680359b9acf1c802a10f1c6e7b147b6
     entity_id: 0929443bbd6b2cda72693eedbd337298
     domain: switch
+    enabled: false
   - delay: '{{ dl }}'
+    enabled: false
   - type: turn_on
     device_id: 9680359b9acf1c802a10f1c6e7b147b6
     entity_id: 44f963b96b34d6cd550695ce6f74a9e8
     domain: switch
+    enabled: false
   alias: eco_chauffage_1er
   description: eco_chauffage_1er (l1 = on, l2  = on)
 hg_chauffage_rdc:
@@ -237,11 +243,14 @@ hg_chauffage_1er:
     device_id: 9680359b9acf1c802a10f1c6e7b147b6
     entity_id: 0929443bbd6b2cda72693eedbd337298
     domain: switch
+    enabled: false
   - delay: '{{ dl }}'
+    enabled: false
   - type: turn_on
     device_id: 9680359b9acf1c802a10f1c6e7b147b6
     entity_id: 44f963b96b34d6cd550695ce6f74a9e8
     domain: switch
+    enabled: false
   alias: hg_chauffage_1er
   description: hg_chauffage_1er (l1 = off, l2  = on)
 off_chauffage_rdc:
@@ -319,10 +328,13 @@ off_chauffage_1er:
     device_id: 9680359b9acf1c802a10f1c6e7b147b6
     entity_id: 0929443bbd6b2cda72693eedbd337298
     domain: switch
+    enabled: false
   - delay: '{{ dl }}'
+    enabled: false
   - type: turn_off
     device_id: 9680359b9acf1c802a10f1c6e7b147b6
     entity_id: 44f963b96b34d6cd550695ce6f74a9e8
     domain: switch
+    enabled: false
   alias: off_chauffage_1er
   description: off_chauffage_1er (l1 = on, l2  = off)

@@ -7,7 +7,6 @@ from datetime import datetime, timezone
 import urllib.parse
 import yaml
 import logging
-from aiofile import async_open
 
 # Documentation
 # https://confluence-meteofrance.atlassian.net/wiki/spaces/OpenDataMeteoFrance/overview?homepageId=222265642
@@ -58,18 +57,13 @@ def meteo(stations_list: dict, token : str):
             except Exception as e:
                 log.error(f" in parsing meteofrance data for station: {station=}")
 
+
 @pyscript_executor                
 def read_yaml_file(file_name):
     with open(file_name,'r',encoding='utf-8') as file_desc:
         content = yaml.safe_load(file_desc)
     return content
 
-async def read_async_yaml_file(file_name):
-    async with async_open(file_name,'r') as file_desc:
-        data = await file_desc.read()
-        content = yaml.safe_load(data)
-    return content
-    
 @service
 def meteofrance():
     #log.error(f"Get MeteoFrance data") 

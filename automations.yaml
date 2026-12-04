@@ -64,6 +64,11 @@
   - action: pyscript.meteofrance
     metadata: {}
     data: {}
+    enabled: true
+  - action: pyscript.testpy
+    metadata: {}
+    data: {}
+    enabled: false
   mode: single
 - id: '1761835766822'
   alias: get_file_nivose

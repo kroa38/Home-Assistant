@@ -2,7 +2,6 @@
 .cloud/
 .cache/
 .ha_run.lock
-custom_components/
 deps/
 *.log*
 secrets.yaml
