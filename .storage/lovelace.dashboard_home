@@ -13,7 +13,7 @@
               "cards": [
                 {
                   "type": "markdown",
-                  "content": "{% if is_state('switch.heater_kitchen_l1','off')  and\nis_state('switch.heater_kitchen_l2','off') and\nis_state('switch.heater_livingroom_l1','off')  and\nis_state('switch.heater_livingroom_l2','off') and\nis_state('switch.heater_saloon_l1','off')  and\nis_state('switch.heater_saloon_l2','off') and\nis_state('switch.heater_sdb_h_l1','off')  and\nis_state('switch.heater_sdb_h_l2','off') and\nis_state('switch.heater_yoann_l1','off')  and\nis_state('switch.heater_yoann_l2','off') and\nis_state('switch.heater_amandine_l1','off')  and\nis_state('switch.heater_amandine_l2','off') %}\n\n## Chauffage Mode :<font color=#94ff66 > CONFORT </font>\n\n{% elif is_state('switch.heater_kitchen_l1','on')  and\nis_state('switch.heater_kitchen_l2','on') and\nis_state('switch.heater_livingroom_l1','on')  and\nis_state('switch.heater_livingroom_l2','on') and\nis_state('switch.heater_saloon_l1','on')  and\nis_state('switch.heater_saloon_l2','on') and\nis_state('switch.heater_sdb_h_l1','on')  and\nis_state('switch.heater_sdb_h_l2','on') and\nis_state('switch.heater_yoann_l1','on')  and\nis_state('switch.heater_yoann_l2','on') and\nis_state('switch.heater_amandine_l1','on')  and\nis_state('switch.heater_amandine_l2','on') %}\n\n## Chauffage Mode :<font color=orange > ECO </font>\n\n{% elif is_state('switch.heater_kitchen_l1','off')  and\nis_state('switch.heater_kitchen_l2','on') and\nis_state('switch.heater_livingroom_l1','off')  and\nis_state('switch.heater_livingroom_l2','on') and\nis_state('switch.heater_saloon_l1','off')  and\nis_state('switch.heater_saloon_l2','on') and\nis_state('switch.heater_sdb_h_l1','off')  and\nis_state('switch.heater_sdb_h_l2','on') and\nis_state('switch.heater_yoann_l1','off')  and\nis_state('switch.heater_yoann_l2','on') and\nis_state('switch.heater_amandine_l1','off')  and\nis_state('switch.heater_amandine_l2','on') %}\n\n## Chauffage Mode :<font color=cyan > HG </font>\n\n{% elif is_state('switch.heater_kitchen_l1','on')  and\nis_state('switch.heater_kitchen_l2','off') and\nis_state('switch.heater_livingroom_l1','on')  and\nis_state('switch.heater_livingroom_l2','off') and\nis_state('switch.heater_saloon_l1','on')  and\nis_state('switch.heater_saloon_l2','off') and\nis_state('switch.heater_sdb_h_l1','on')  and\nis_state('switch.heater_sdb_h_l2','off') and\nis_state('switch.heater_yoann_l1','on')  and\nis_state('switch.heater_yoann_l2','off') and\nis_state('switch.heater_amandine_l1','on')  and\nis_state('switch.heater_amandine_l2','off') %}\n\n## Chauffage Mode :<font color=red > OFF </font>\n\n{% else %}\n\n## Chauffage Mode :<font color=red > Unknow </font>\n\n{% endif %}"
+                  "content": "{% if is_state('input_boolean.chauffage_mode_auto', 'on') %}\n## Chauffage Mode :<font color=#F527D6 > Calendar </font>\n\n{% elif is_state('input_boolean.chauffage_mode_confort','on') %}\n## Chauffage Mode :<font color=#F57927 > CONFORT </font>\n\n{% elif is_state('input_boolean.chauffage_mode_eco','on') %}\n## Chauffage Mode :<font color=#F5A327 > ECO </font>\n\n{% elif is_state('input_boolean.chauffage_mode_hg','on') %}\n## Chauffage Mode :<font color=#27D3F5 > HG </font>\n\n{% elif is_state('input_boolean.chauffage_mode_off''on') %}\n## Chauffage Mode :<font color=black > OFF </font>\n\n{% else %}\n## Chauffage Mode :<font color=red > Unknow </font>\n\n{% endif %}"
                 },
                 {
                   "type": "markdown",
@@ -262,19 +262,19 @@
                 },
                 {
                   "type": "tile",
-                  "entity": "input_boolean.chauffage_mode_auto",
-                  "features_position": "bottom",
-                  "vertical": false,
                   "grid_options": {
                     "columns": 12,
                     "rows": 1
                   },
-                  "name": "AUTO",
+                  "entity": "input_boolean.chauffage_mode_auto",
+                  "name": "Calendar",
                   "show_entity_picture": false,
                   "hide_state": false,
+                  "vertical": false,
                   "tap_action": {
                     "action": "none"
-                  }
+                  },
+                  "features_position": "bottom"
                 },
                 {
                   "type": "tile",
@@ -474,37 +474,35 @@
                 {
                   "graph": "line",
                   "type": "sensor",
-                  "entity": "sensor.linky_easf01",
-                  "detail": 1,
-                  "name": "HC"
-                },
-                {
-                  "graph": "line",
-                  "type": "sensor",
-                  "entity": "sensor.linky_easf02",
-                  "detail": 1,
-                  "name": "HP"
-                },
-                {
-                  "graph": "line",
-                  "type": "sensor",
                   "entity": "sensor.linky_sinsts",
                   "detail": 1,
-                  "name": "Puissance Instantanée"
+                  "name": "Puissance Instantanée",
+                  "grid_options": {
+                    "rows": 2,
+                    "columns": 12
+                  }
                 },
                 {
                   "graph": "line",
                   "type": "sensor",
                   "entity": "sensor.linky_ccasn",
                   "detail": 1,
-                  "name": "Power"
+                  "name": "Power",
+                  "grid_options": {
+                    "rows": 2,
+                    "columns": 12
+                  }
                 },
                 {
                   "graph": "line",
                   "type": "sensor",
                   "entity": "sensor.linky_ccasn_1",
                   "detail": 1,
-                  "name": "Power -1H"
+                  "name": "Power -1H",
+                  "grid_options": {
+                    "rows": 2,
+                    "columns": 12
+                  }
                 },
                 {
                   "graph": "line",
@@ -512,15 +510,6 @@
                   "entity": "sensor.linky_relais",
                   "detail": 1,
                   "name": "Relay State"
-                },
-                {
-                  "graph": "line",
-                  "type": "sensor",
-                  "entity": "sensor.linky_umoy1",
-                  "detail": 1,
-                  "name": "Voltage ",
-                  "icon": "mdi:current-ac",
-                  "unit": "Vrms"
                 }
               ]
             }
@@ -530,7 +519,10 @@
               "type": "markdown",
               "text_only": true,
               "content": "# Linky"
-            }
+            },
+            "layout": "responsive",
+            "badges_position": "bottom",
+            "badges_wrap": "wrap"
           },
           "icon": "mdi:home-lightning-bolt-outline",
           "cards": []

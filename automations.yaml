@@ -549,7 +549,7 @@
   description: ''
   triggers:
   - trigger: time_pattern
-    minutes: /30
+    hours: /23
   conditions: []
   actions:
   - action: shell_command.wifi_info
@@ -586,9 +586,7 @@
   description: ''
   triggers:
   - trigger: time_pattern
-    hours: '04'
-    minutes: '37'
-    seconds: '00'
+    hours: '0'
   conditions: []
   actions:
   - action: hassio.host_reboot
