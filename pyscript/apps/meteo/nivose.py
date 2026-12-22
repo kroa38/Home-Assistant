@@ -184,7 +184,7 @@ def read_yaml_file(file_name):
 @service
 def command_file_nivose():
     #log.error(f"Get File Nivose")
-    liste = read_yaml_file("pyscript/liste_stations_nivose.yaml")
+    liste = read_yaml_file("pyscript/apps/meteo/liste_stations_nivose.yaml")
     token = read_yaml_file("secrets.yaml")
     await command_file(liste, token["nivose"])
 
@@ -193,7 +193,7 @@ def command_file_nivose():
 @service
 def get_data_nivose():
     #log.error(f"Get Data Nivose")
-    liste = read_yaml_file("pyscript/liste_stations_nivose.yaml")
+    liste = read_yaml_file("pyscript/apps/meteo/liste_stations_nivose.yaml")
     token = read_yaml_file("secrets.yaml")
     await get_file(liste, token["nivose"])
 

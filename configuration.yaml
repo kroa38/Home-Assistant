@@ -39,7 +39,11 @@ scene: !include scenes.yaml
 #python scripting
 pyscript: 
   allow_all_imports: true
-  hass_is_global: true
+  apps:
+    meteo:
+    idealo-price-monitor:
+  hass_is_global: true    
+  
 
 #shell command with terminal & ssh add-on
 shell_command: !include includes/shell_command.yaml

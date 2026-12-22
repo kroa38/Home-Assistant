@@ -67,7 +67,7 @@ def read_yaml_file(file_name):
 @service
 def meteofrance():
     #log.error(f"Get MeteoFrance data") 
-    liste = read_yaml_file("pyscript/liste_stations_meteo.yaml")
+    liste = read_yaml_file("pyscript/apps/meteo/liste_stations_meteo.yaml")
     token = read_yaml_file("secrets.yaml")
     await meteo(liste, token["meteo"]) 
         
