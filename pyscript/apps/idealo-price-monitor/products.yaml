@@ -1,5 +1,13 @@
 products:
-  - id: ugreen_dxp2800
-    name: "UGREEN NASync DXP2800"
+  - id: nas_ugreen_dxp2800
+    name: "NAS Ugreen DXP2800"
     url: "https://www.idealo.fr/prix/205479003/ugreen-nasync-dxp2800.html"
     target_price: 300.00
+  - id: casque_petzl_sirocco
+    name: "Casque Petzl Sirocco White M-L"
+    url: "https://www.idealo.fr/prix/204542896/petzl-sirocco-white-2024-size-m-l.html"
+    target_price: 92.00
+  - id: casque_edelride_salathe_oasis
+    name: "Casque Edelride Salathe Oasis 52-62"
+    url: "https://www.idealo.fr/prix/6547973/edelrid-salathe-52-62-oasis.html"
+    target_price: 90.00

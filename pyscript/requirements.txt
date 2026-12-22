@@ -1,3 +1,6 @@
 beautifulsoup4
 requests
 pyyaml
+curl_cffi
+
+
