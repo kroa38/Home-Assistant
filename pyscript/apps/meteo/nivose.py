@@ -66,7 +66,7 @@ async def fetch(session, url, headers, err):
 #----------------------------------------------------------------
 # Genere les fichiers climat pour le nivose
 #----------------------------------------------------------------
-def command_file(list_stations_nivose : dict, token : str):
+async def command_file(list_stations_nivose : dict, token : str):
     async with aiohttp.ClientSession() as session:
         #file_dict = {}
         for station in list_stations_nivose:
@@ -86,16 +86,18 @@ def command_file(list_stations_nivose : dict, token : str):
             if not response:
                 log.error(f" Echec commande fichier : Station {station['alias']} ")
                 state.set(station['file_helper'], 0)
+                #service.call('input_number', 'set_value', entity_id=f"'{station['file_helper']}'", value=0)
                 # Mise à jour du numéro de fichier dans la liste des stations 
             else:
                 #log.error(f" commande fichier ok: Station {station['alias']}  : {int(response['elaboreProduitAvecDemandeResponse']['return'])}")
                 # mise a jour du helper dans HASS avec le numero du fichier a récupérer
                 state.set(station['file_helper'],int(response['elaboreProduitAvecDemandeResponse']['return']))
 
+
 #----------------------------------------------------------------
 # Récupère les données nivose
 #----------------------------------------------------------------
-def get_file(list_stations_nivose : dict, token : str):
+async def get_file(list_stations_nivose : dict, token : str):
 
     async with aiohttp.ClientSession() as session:
 
@@ -149,6 +151,12 @@ def get_file(list_stations_nivose : dict, token : str):
             state.set(station['entities']['gust'],windgust)
             state.set(station['entities']['wind'],wind)
 
+            #service.call('input_number', 'set_value', entity_id=f"'{station['entities']['temp']}'", value=temperature) 
+            #service.call('input_number', 'set_value', entity_id=f"'{station['entities']['hum']}'", value=humidity) 
+            #service.call('input_number', 'set_value', entity_id=f"'{station['entities']['chill']}'", value=windchill) 
+            #service.call('input_number', 'set_value', entity_id=f"'{station['entities']['snow']}'", value=snow) 
+            #service.call('input_number', 'set_value', entity_id=f"'{station['entities']['gust']}'", value=windgust) 
+            #service.call('input_number', 'set_value', entity_id=f"'{station['entities']['wind']}'", value=wind)
 
 
 def calcul_windchill(temperature_celsius, vitesse_vent_kmh):

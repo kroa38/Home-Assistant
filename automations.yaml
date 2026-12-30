@@ -592,4 +592,8 @@
   - action: hassio.host_reboot
     metadata: {}
     data: {}
+    enabled: false
+  - action: homeassistant.restart
+    metadata: {}
+    data: {}
   mode: single

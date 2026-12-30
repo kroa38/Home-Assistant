@@ -30,7 +30,7 @@ async def fetch(session, url, headers=None):
             return None
         
 # function qui retourne les données de l'api meteofrance
-def meteo(stations_list: dict, token : str):
+async def meteo(stations_list: dict, token : str):
     async with aiohttp.ClientSession() as session:
         """
         https://public-api.meteofrance.fr/public/DPObs/v2/station/infrahoraire-6m?id_station=38185012&format=json
@@ -50,10 +50,12 @@ def meteo(stations_list: dict, token : str):
                 t = round(t,1) 
                 #log.error(f"Temperature {t} °C") 
                 state.set(station['entities']['temperature'],t)
+                #service.call('input_number', 'set_value', entity_id=f"'{station['entities']['temperature']}'",value=t)
                 u = float(result[0]['u'])
                 u = round(u)
                 #log.error(f"Humidité {u} %") 
                 state.set(station['entities']['humidity'],u)
+                #service.call('input_number', 'set_value', entity_id=f"'{station['entities']['humidity']}'",value=u)
             except Exception as e:
                 log.error(f" in parsing meteofrance data for station: {station=}")
 

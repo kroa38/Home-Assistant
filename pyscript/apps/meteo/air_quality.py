@@ -46,6 +46,7 @@ async def get_atmo(token : str):
             #log.error(result)
             indice = result['data'][0]['indice']
             state.set('input_number.air_quality',round(indice))
+            #service.call('input_number', 'set_value', entity_id='input_number.air_quality', value=round(indice))
             # log.error(f"Indice global: {indice}")
             qualificatif = result['data'][0]['qualificatif']
             #log.error(f"Indice global: {indice}, Qualificatif: {qualificatif}")    
